@@ -1,9 +1,9 @@
 {
   "username": "PongLee",
   "solved": {
-    "All": 38,
+    "All": 40,
     "Easy": 29,
-    "Medium": 9,
+    "Medium": 11,
     "Hard": 0
   },
   "totals": {
@@ -12,6 +12,6 @@
     "Medium": 2168,
     "Hard": 1006
   },
-  "lastSolved": "2026-12-30T00:48:52+00:00",
-  "updatedAt": "2026-12-31T19:48:19.726254+00:00"
+  "lastSolved": "2027-01-01T01:25:02+00:00",
+  "updatedAt": "2027-01-01T19:48:52.884102+00:00"
 }
